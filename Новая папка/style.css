@@ -1,0 +1,189 @@
+.bordered {
+    border: 2px solid;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 0;
+}
+
+.bor-black {
+    border-color: #000;
+}
+
+.bor-red {
+    border-color: #ff0000;
+}
+
+.bor-rad10 {
+    border-radius: 10px;
+}
+
+.bor-rad25 {
+    border-radius: 25px;
+}
+
+.bg-deepskyblue {
+    background-color: deepskyblue;
+}
+
+.bg-azure {
+    background-color: azure;
+}
+
+.bord-left {
+    border-left: 5px solid;
+}
+
+.bor-green {
+    border-color: #008000;
+}
+
+/* Задание 2: Соялар (Shadows) */
+.text-back-black-shad {
+    text-shadow: 2px 2px 4px #000;
+    color: #fff;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.text-blue-bot-left-shad {
+    text-shadow: -2px 2px 4px #00f;
+    color: #fff;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.text-green-top-right-shad {
+    text-shadow: 2px -2px 4px #008000;
+    color: #fff;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.box-back-black-shad {
+    box-shadow: 5px 5px 10px #000;
+    padding: 15px;
+    margin: 10px 0;
+    background-color: #fff;
+}
+
+.box-green-top-left-shad {
+    box-shadow: -5px -5px 10px #008000;
+    padding: 15px;
+    margin: 10px 0;
+    background-color: #fff;
+}
+
+.box-blue-bot-right-shad {
+    box-shadow: 5px 5px 10px #00f;
+    padding: 15px;
+    margin: 10px 0;
+    background-color: #fff;
+}
+
+/* Задание 3: Анимациялар (Animations) */
+.square {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    cursor: pointer;
+}
+
+.anim-move {
+    animation: move 2s infinite alternate;
+}
+
+@keyframes move {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(100px);
+    }
+}
+
+.anim-spin {
+    animation: spin 2s infinite linear;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.anim-chamelion {
+    transition: background-color 0.5s;
+}
+
+.anim-chamelion:hover {
+    background-color: #ff00ff;
+}
+
+.anim-all {
+    animation: allAnimation 3s infinite;
+}
+
+@keyframes allAnimation {
+    0% {
+        transform: translate(0, 0) rotate(0deg);
+        background-color: azure;
+    }
+
+    25% {
+        transform: translate(100px, 0) rotate(90deg);
+        background-color: #ff4500;
+    }
+
+    50% {
+        transform: translate(100px, 100px) rotate(180deg);
+        background-color: #00ff00;
+    }
+
+    75% {
+        transform: translate(0, 100px) rotate(270deg);
+        background-color: #0000ff;
+    }
+
+    100% {
+        transform: translate(0, 0) rotate(360deg);
+        background-color: azure;
+    }
+}
+
+/* Задание 4: Карточка (Card) */
+.card {
+    width: 300px;
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.card_head {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card_body {
+    font-size: 14px;
+}
+
+.box-back-silver-shad {
+    box-shadow: 3px 3px 6px #c0c0c0;
+    background-color: #f0f0f0;
+}
+
+/* Задание 5: Flexbox билан экранни бўлиш (Screen Division) */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    width: 100%;
